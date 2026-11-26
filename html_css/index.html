@@ -1,0 +1,122 @@
+<!-- html- hypertext markup language -->
+<!-- tags, elements, html structure, attributed, semantic tags -->
+
+<! DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="descriptions" content="WIT html class">
+        <title>HTML class Nov 26</title>
+        <style>
+            h1{
+                color:blueviolet;
+            }
+        </style>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="style2.css">
+
+    </head>
+    <body>
+        <section class="cards">
+            <h1 class="fix">Start of card this is fix</h1>
+            <h1 class="h1incards">Start of card</h1>
+            <p>this is a card1</p>
+
+        </section>
+        <section class="cards">
+           
+            <p class="pincard">this is a card2</p>
+
+        </section>
+        <div>
+            <h1>hello world</h1>
+            <h2 style="color: aqua; border: 1px solid black;">this is h2</h2>
+            <h3>h3 the stylecss has the orange color</h3>
+            <h3>h3 the style2css has aqua color</h3>
+            <h4 class="yellow">h4</h4>
+            <h5 id="blue">h5</h5>
+            <h6>hh6</h6>
+            <p>this is the paragraph text</p>
+            <a href="https://www.google.com" target="_blank">click here to google</a>
+            <!-- type attribute for list (circle,square, none, disclosure(closed/open)) -->
+            <ul type="circle">
+                <li>no.1 in ul</li>
+                <li>this is second</li>
+            </ul>
+            <!-- type attribute for list (A,a,1,I), start defines the starting number -->
+            <ol type="A" start="2">
+                <li>no.1 in this ol</li>
+                <li>this is second</li>
+
+            </ol>
+
+
+        </div>
+        <div>
+            <table border="1" cellpadding="5" cellspacing="3">
+                <thead>
+                    <tr>
+                        <th>S/N</th>
+                        <th>Name</th>
+                        <th>Age</th>
+                        <th>favorite color</th>
+                        <th>Country</th>
+                    </tr>
+
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Zakia</td>
+                        <td>19</td>
+                        <td>purple</td>
+                        <td>Canada</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Eliza</td>
+                        <td>20</td>
+                        <td>pink</td>
+                        <td>Canada</td>
+                    </tr>
+                    
+                </tbody>
+                <tfoot>
+                    <!-- optional -->
+                </tfoot>
+            </table>
+        <div>
+            <!-- for: which item is this label for (match with the id) -->
+             <!-- type: the type of the input -->
+              <!-- id: for thr front end(label,css,js) -->
+               <!--  name: for the backend-->
+                 <!-- value : is to store the input -->
+            <form method="GET">
+                <label for="email">Email: </label>
+                <input type="email" id="email" name="email" placeholder="example@gmail.com">
+                <br>
+                <label for="password">Password: </label>
+                <input type="password" name="password" id="password" minlength="8" maxlength="18" pattern="[a-z0-9]+" required>
+                <br>
+                <label >Gender</label>
+                
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+                <br>
+                <br>
+                <input type="submit" name="submit" id="submit" value="Submit">
+            </form>
+        </div>
+        </div>
+        <section>
+
+
+        </section>
+    </body>
+
+
+
+</html>
